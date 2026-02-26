@@ -41,7 +41,8 @@ A React Native mobile app built for SolYield's field technicians. The app helps 
 ![WhatsApp Image 2026-02-26 at 19 12 38](https://github.com/user-attachments/assets/7ef026ec-1291-4b11-aa79-e17eeac46b95)
 
 ## Video Walkthrough
-(Add link to screen recording here)
+[Level 1 Demo - SolYield Hackathon](https://youtube.com/shorts/MuD-NgnKg5Q?si=9RYzLQ13CP_daLeN)
+
 
 ## Tech Stack
 - React Native + Expo
